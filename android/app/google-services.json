@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290299744950",
+    "project_id": "first-product-eb203",
+    "storage_bucket": "first-product-eb203.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290299744950:android:27db7835ce3df495818c17",
+        "android_client_info": {
+          "package_name": "com.example.e_coemmerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBplavAAU6zkaa61gLqc3NIZJ7qlKEL1x8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
